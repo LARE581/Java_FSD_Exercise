@@ -1,0 +1,1223 @@
+[
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f701"
+    },
+    "requestNo": "REQ-2026-000001",
+    "title": "Upgrade staging database cluster",
+    "description": "Increase replica set storage and memory for load testing.",
+    "category": "IT",
+    "priority": "HIGH",
+    "status": "DRAFT",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f004"
+      },
+      "name": "Asha Nair"
+    },
+    "assignedReviewer": null,
+    "submittedAt": null,
+    "sla": null,
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-28T07:30:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-28T07:30:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T07:30:00Z"
+    },
+    "version": 0
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f702"
+    },
+    "requestNo": "REQ-2026-000002",
+    "title": "Purchase ergonomic standing desks",
+    "description": "Four standing desks for the engineering bay.",
+    "category": "PROCUREMENT",
+    "priority": "LOW",
+    "status": "DRAFT",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f005"
+      },
+      "name": "Karthik Subramanian"
+    },
+    "assignedReviewer": null,
+    "submittedAt": null,
+    "sla": null,
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-27T13:10:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-27T13:10:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T13:10:00Z"
+    },
+    "version": 0
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f703"
+    },
+    "requestNo": "REQ-2026-000003",
+    "title": "New laptop for data team",
+    "description": "32GB RAM workstation for incoming data analyst.",
+    "category": "IT",
+    "priority": "MEDIUM",
+    "status": "PENDING",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f004"
+      },
+      "name": "Asha Nair"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f002"
+      },
+      "name": "Ravi Kumar"
+    },
+    "submittedAt": {
+      "$date": "2026-11-28T08:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-30T08:00:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-28T07:45:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-28T08:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-28T07:45:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T08:00:00Z"
+    },
+    "version": 1
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f704"
+    },
+    "requestNo": "REQ-2026-000004",
+    "title": "Annual cloud security audit budget",
+    "description": "External penetration testing and compliance review allocation.",
+    "category": "FINANCE",
+    "priority": "HIGH",
+    "status": "PENDING",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f005"
+      },
+      "name": "Karthik Subramanian"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f003"
+      },
+      "name": "Meera Krishnan"
+    },
+    "submittedAt": {
+      "$date": "2026-11-27T10:20:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-28T10:20:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-27T10:00:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-27T10:20:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-27T10:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T10:20:00Z"
+    },
+    "version": 1
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f705"
+    },
+    "requestNo": "REQ-2026-000005",
+    "title": "Emergency production failover key rotation",
+    "description": "Immediate rotation of TLS certificates and API signing keys.",
+    "category": "IT",
+    "priority": "CRITICAL",
+    "status": "ESCALATED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f006"
+      },
+      "name": "Divya Sundaram"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f002"
+      },
+      "name": "Ravi Kumar"
+    },
+    "submittedAt": {
+      "$date": "2026-11-26T09:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-26T13:00:00Z"
+      },
+      "breached": true,
+      "breachedAt": {
+        "$date": "2026-11-26T13:05:00Z"
+      }
+    },
+    "escalatedAt": {
+      "$date": "2026-11-26T14:00:00Z"
+    },
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-26T08:50:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-26T09:00:00Z"
+        }
+      },
+      {
+        "action": "ESCALATED",
+        "fromStatus": "PENDING",
+        "toStatus": "ESCALATED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f002"
+          },
+          "name": "Ravi Kumar",
+          "role": "REVIEWER"
+        },
+        "remarks": "Escalated to Admin for cross-team signoff",
+        "at": {
+          "$date": "2026-11-26T14:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-26T08:50:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T14:00:00Z"
+    },
+    "version": 2
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f706"
+    },
+    "requestNo": "REQ-2026-000006",
+    "title": "Conference workshop sponsorship",
+    "description": "Sponsor developer booth at regional tech conference.",
+    "category": "GENERAL",
+    "priority": "MEDIUM",
+    "status": "APPROVED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f004"
+      },
+      "name": "Asha Nair"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f003"
+      },
+      "name": "Meera Krishnan"
+    },
+    "submittedAt": {
+      "$date": "2026-11-20T11:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-22T11:00:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": {
+        "userId": {
+          "$oid": "6744b0a1f1a2b3c4d5e6f003"
+        },
+        "name": "Meera Krishnan",
+        "role": "REVIEWER"
+      },
+      "reason": "Within Q4 community budget",
+      "at": {
+        "$date": "2026-11-21T15:30:00Z"
+      }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-20T10:30:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-20T11:00:00Z"
+        }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f003"
+          },
+          "name": "Meera Krishnan",
+          "role": "REVIEWER"
+        },
+        "remarks": "Within Q4 community budget",
+        "at": {
+          "$date": "2026-11-21T15:30:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-20T10:30:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T15:30:00Z"
+    },
+    "version": 2
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f707"
+    },
+    "requestNo": "REQ-2026-000007",
+    "title": "Additional SaaS analytics seats",
+    "description": "Requesting 15 extra seats for product telemetry tool.",
+    "category": "PROCUREMENT",
+    "priority": "MEDIUM",
+    "status": "REJECTED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f005"
+      },
+      "name": "Karthik Subramanian"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f002"
+      },
+      "name": "Ravi Kumar"
+    },
+    "submittedAt": {
+      "$date": "2026-11-18T09:15:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-20T09:15:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "REJECTED",
+      "by": {
+        "userId": {
+          "$oid": "6744b0a1f1a2b3c4d5e6f002"
+        },
+        "name": "Ravi Kumar",
+        "role": "REVIEWER"
+      },
+      "reason": "Reclaim 8 unused seats first before ordering new ones",
+      "at": {
+        "$date": "2026-11-19T11:45:00Z"
+      }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-18T09:00:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-18T09:15:00Z"
+        }
+      },
+      {
+        "action": "REJECTED",
+        "fromStatus": "PENDING",
+        "toStatus": "REJECTED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f002"
+          },
+          "name": "Ravi Kumar",
+          "role": "REVIEWER"
+        },
+        "reason": "Reclaim 8 unused seats first before ordering new ones",
+        "at": {
+          "$date": "2026-11-19T11:45:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-18T09:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T11:45:00Z"
+    },
+    "version": 2
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f708"
+    },
+    "requestNo": "REQ-2026-000008",
+    "title": "Summer internship stipend revision",
+    "description": "Align stipend band with updated HR market benchmark.",
+    "category": "HR",
+    "priority": "LOW",
+    "status": "CLOSED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f006"
+      },
+      "name": "Divya Sundaram"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f003"
+      },
+      "name": "Meera Krishnan"
+    },
+    "submittedAt": {
+      "$date": "2026-11-05T10:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-08T10:00:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": {
+        "userId": {
+          "$oid": "6744b0a1f1a2b3c4d5e6f003"
+        },
+        "name": "Meera Krishnan",
+        "role": "REVIEWER"
+      },
+      "reason": "Approved by HR review",
+      "at": {
+        "$date": "2026-11-06T14:00:00Z"
+      }
+    },
+    "closedAt": {
+      "$date": "2026-11-07T09:00:00Z"
+    },
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-05T09:30:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-05T10:00:00Z"
+        }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f003"
+          },
+          "name": "Meera Krishnan",
+          "role": "REVIEWER"
+        },
+        "reason": "Approved by HR review",
+        "at": {
+          "$date": "2026-11-06T14:00:00Z"
+        }
+      },
+      {
+        "action": "CLOSED",
+        "fromStatus": "APPROVED",
+        "toStatus": "CLOSED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Request closed",
+        "at": {
+          "$date": "2026-11-07T09:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-05T09:30:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-07T09:00:00Z"
+    },
+    "version": 3
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f709"
+    },
+    "requestNo": "REQ-2026-000009",
+    "title": "Decommission legacy build agent",
+    "description": "Retire old Jenkins runner after migration to CI runners.",
+    "category": "IT",
+    "priority": "LOW",
+    "status": "CLOSED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f004"
+      },
+      "name": "Asha Nair"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f002"
+      },
+      "name": "Ravi Kumar"
+    },
+    "submittedAt": {
+      "$date": "2026-10-25T10:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-10-28T10:00:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": {
+        "userId": {
+          "$oid": "6744b0a1f1a2b3c4d5e6f002"
+        },
+        "name": "Ravi Kumar",
+        "role": "REVIEWER"
+      },
+      "reason": "Migration verified",
+      "at": {
+        "$date": "2026-10-26T12:00:00Z"
+      }
+    },
+    "closedAt": {
+      "$date": "2026-10-27T16:00:00Z"
+    },
+    "archived": true,
+    "archivedAt": {
+      "$date": "2026-11-01T10:00:00Z"
+    },
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-10-25T09:45:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-10-25T10:00:00Z"
+        }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f002"
+          },
+          "name": "Ravi Kumar",
+          "role": "REVIEWER"
+        },
+        "reason": "Migration verified",
+        "at": {
+          "$date": "2026-10-26T12:00:00Z"
+        }
+      },
+      {
+        "action": "CLOSED",
+        "fromStatus": "APPROVED",
+        "toStatus": "CLOSED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Request closed",
+        "at": {
+          "$date": "2026-10-27T16:00:00Z"
+        }
+      },
+      {
+        "action": "ARCHIVED",
+        "fromStatus": "CLOSED",
+        "toStatus": "CLOSED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f001"
+          },
+          "name": "Vikram Menon",
+          "role": "ADMIN"
+        },
+        "remarks": "Archived",
+        "at": {
+          "$date": "2026-11-01T10:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-10-25T09:45:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-01T10:00:00Z"
+    },
+    "version": 4
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f710"
+    },
+    "requestNo": "REQ-2026-000010",
+    "title": "Backup monitors for QA lab",
+    "description": "Two 27-inch displays for QA test bench.",
+    "category": "PROCUREMENT",
+    "priority": "LOW",
+    "status": "DRAFT",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f007"
+      },
+      "name": "Arjun Balaji"
+    },
+    "assignedReviewer": null,
+    "submittedAt": null,
+    "sla": null,
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": true,
+    "deletedAt": {
+      "$date": "2026-11-12T10:00:00Z"
+    },
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f007"
+          },
+          "name": "Arjun Balaji",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-11T14:00:00Z"
+        }
+      },
+      {
+        "action": "DELETED",
+        "fromStatus": "DRAFT",
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f001"
+          },
+          "name": "Vikram Menon",
+          "role": "ADMIN"
+        },
+        "remarks": "Soft deleted",
+        "at": {
+          "$date": "2026-11-12T10:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-11T14:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-12T10:00:00Z"
+    },
+    "version": 1
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f711"
+    },
+    "requestNo": "REQ-2026-000011",
+    "title": "Team offsite travel reimbursement policy",
+    "description": "Clarify meal caps for multi-day team offsites.",
+    "category": "HR",
+    "priority": "MEDIUM",
+    "status": "APPROVED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f005"
+      },
+      "name": "Karthik Subramanian"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f003"
+      },
+      "name": "Meera Krishnan"
+    },
+    "submittedAt": {
+      "$date": "2026-11-14T08:30:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-16T08:30:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": {
+      "outcome": "APPROVED",
+      "by": {
+        "userId": {
+          "$oid": "6744b0a1f1a2b3c4d5e6f003"
+        },
+        "name": "Meera Krishnan",
+        "role": "REVIEWER"
+      },
+      "reason": "Policy wording updated",
+      "at": {
+        "$date": "2026-11-15T10:15:00Z"
+      }
+    },
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-14T08:00:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f005"
+          },
+          "name": "Karthik Subramanian",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-14T08:30:00Z"
+        }
+      },
+      {
+        "action": "APPROVED",
+        "fromStatus": "PENDING",
+        "toStatus": "APPROVED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f003"
+          },
+          "name": "Meera Krishnan",
+          "role": "REVIEWER"
+        },
+        "reason": "Policy wording updated",
+        "at": {
+          "$date": "2026-11-15T10:15:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-14T08:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T10:15:00Z"
+    },
+    "version": 2
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f712"
+    },
+    "requestNo": "REQ-2026-000012",
+    "title": "On-call rotation payout adjustment",
+    "description": "Weekend incident response allowance for SRE team.",
+    "category": "FINANCE",
+    "priority": "HIGH",
+    "status": "ESCALATED",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f004"
+      },
+      "name": "Asha Nair"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f002"
+      },
+      "name": "Ravi Kumar"
+    },
+    "submittedAt": {
+      "$date": "2026-11-24T12:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-25T12:00:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": {
+      "$date": "2026-11-25T09:00:00Z"
+    },
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-24T11:30:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f004"
+          },
+          "name": "Asha Nair",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-24T12:00:00Z"
+        }
+      },
+      {
+        "action": "ESCALATED",
+        "fromStatus": "PENDING",
+        "toStatus": "ESCALATED",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f002"
+          },
+          "name": "Ravi Kumar",
+          "role": "REVIEWER"
+        },
+        "remarks": "Requires finance/admin approval",
+        "at": {
+          "$date": "2026-11-25T09:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-24T11:30:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:00:00Z"
+    },
+    "version": 2
+  },
+  {
+    "_id": {
+      "$oid": "6744c0a1f1a2b3c4d5e6f713"
+    },
+    "requestNo": "REQ-2026-000013",
+    "title": "VPN client license renewal",
+    "description": "Renew annual remote access licenses for engineering.",
+    "category": "IT",
+    "priority": "HIGH",
+    "status": "PENDING",
+    "createdBy": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f006"
+      },
+      "name": "Divya Sundaram"
+    },
+    "assignedReviewer": {
+      "userId": {
+        "$oid": "6744b0a1f1a2b3c4d5e6f002"
+      },
+      "name": "Ravi Kumar"
+    },
+    "submittedAt": {
+      "$date": "2026-11-28T06:00:00Z"
+    },
+    "sla": {
+      "dueAt": {
+        "$date": "2026-11-29T06:00:00Z"
+      },
+      "breached": false,
+      "breachedAt": null
+    },
+    "escalatedAt": null,
+    "decision": null,
+    "closedAt": null,
+    "archived": false,
+    "archivedAt": null,
+    "deleted": false,
+    "deletedAt": null,
+    "history": [
+      {
+        "action": "CREATED",
+        "fromStatus": null,
+        "toStatus": "DRAFT",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Draft created",
+        "at": {
+          "$date": "2026-11-28T05:45:00Z"
+        }
+      },
+      {
+        "action": "SUBMITTED",
+        "fromStatus": "DRAFT",
+        "toStatus": "PENDING",
+        "performedBy": {
+          "userId": {
+            "$oid": "6744b0a1f1a2b3c4d5e6f006"
+          },
+          "name": "Divya Sundaram",
+          "role": "USER"
+        },
+        "remarks": "Submitted for review",
+        "at": {
+          "$date": "2026-11-28T06:00:00Z"
+        }
+      }
+    ],
+    "createdAt": {
+      "$date": "2026-11-28T05:45:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-28T06:00:00Z"
+    },
+    "version": 1
+  }
+]
