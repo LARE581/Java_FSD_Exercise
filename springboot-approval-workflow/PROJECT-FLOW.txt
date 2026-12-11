@@ -1,0 +1,10 @@
+APPROVAL WORKFLOW PATH
+
+USER creates request -> DRAFT -> USER edits if needed -> USER submits -> PENDING (3-day SLA begins)
+ADMIN assigns a REVIEWER -> assigned REVIEWER or ADMIN approves/rejects
+If SLA deadline passes, ADMIN can escalate the request -> ESCALATED
+APPROVED/REJECTED -> ADMIN closes -> CLOSED -> ADMIN archives -> archived=true
+
+Rules: creator owns draft edits and submission; inactive users are blocked; regular USER sees only own requests; reviewer/admin permissions are checked in the service; action history is embedded in each request; timestamps and version are updated on changes.
+
+MongoDB: exactly two collections: users and requests. User snapshots, SLA, decision and history are embedded inside requests, not separate collections.

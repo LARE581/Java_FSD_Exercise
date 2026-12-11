@@ -1,0 +1,9 @@
+DELIVERY STATUS
+
+- Completed project source files were assembled from the uploaded HTML guide's FULL FILE blocks.
+- The incomplete original ZIP project is preserved under original-project-reference/.
+- The HTML guide is included under docs/.
+- Sample JSON files were parsed successfully: 7 users and 13 requests.
+- Build was attempted in the packaging environment but could not run because Maven is not installed and the Maven wrapper could not download its distribution (network access unavailable). Run the build on your Windows machine using the included mvnw.cmd or installed Maven.
+
+Important: this is the guide's no-login / no-JWT learning version. X-User-Id is not authentication and can be spoofed. Do not expose this API publicly with real data until proper authentication and authorization are added.
